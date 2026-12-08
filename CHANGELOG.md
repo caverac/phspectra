@@ -1,3 +1,9 @@
+## [1.6.1](https://github.com/caverac/phspectra/compare/v1.6.0...v1.6.1) (2026-12-08)
+
+### Bug Fixes
+
+- **infrastructure:** upgrade CDK so its custom resource Lambdas run on Node.js 24 ([ecf75f3](https://github.com/caverac/phspectra/commit/ecf75f35082f2d20e52059765f6ae1212a37bc96))
+
 # [1.6.0](https://github.com/caverac/phspectra/compare/v1.5.0...v1.6.0) (2026-05-27)
 
 ### Features
